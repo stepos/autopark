@@ -1,0 +1,15 @@
+{
+  "name": "Autopark — správa vozového parku",
+  "short_name": "Autopark",
+  "description": "Správa vozidel, nákladů a servisních intervalů. Data v souboru, funguje offline.",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "lang": "cs",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
